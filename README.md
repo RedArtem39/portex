@@ -11,15 +11,24 @@ PortEx is a standalone, lightweight command-line utility written in Go for manag
 - External WAN port reachability verification.
 - Temporary TCP listener for connectivity testing.
 
-## Installation / Build
+## Installation
 
+### One-line Install (PowerShell)
+```powershell
+irm https://github.com/RedArtem39/portex/releases/latest/download/install.ps1 | iex
+```
+
+### Manual / Build from Source
 Requires Go 1.20+:
-
 ```bash
-git clone https://github.com/username/portex.git
+git clone https://github.com/RedArtem39/portex.git
 cd portex
 go build -ldflags="-s -w" -o portex.exe .
 ```
+
+To install to User PATH, run `install.bat` or `install.ps1`.
+To uninstall, run `uninstall.bat` or `uninstall.ps1`.
+
 
 ## Usage
 
